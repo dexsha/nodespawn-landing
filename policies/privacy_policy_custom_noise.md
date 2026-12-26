@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date: April 14, 2026**
+**Effective date: December 26, 2026**
 
 ## 1. Introduction
 
